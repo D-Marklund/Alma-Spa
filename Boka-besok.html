@@ -1,78 +1,67 @@
 <!doctype html>
 <html lang="sv">
-  <head>
-    <meta charset="utf-8">
 
-    <title>Boka ditt besök</title>
-  </head>
-  <body>
-    <header>
-      <ul>
-      <li><a href="startsida.html">Tillbaka till startsidan</a></li>
-      <li><a href="klasserochbehandlingar.html">Klasser och Behandlingar</a></li>
-      <li><a href="om-oss.html">Om oss</a></li>
-      <li><a href="tilltugg.html">Barmeny</a></li>
-    </ul>
-      <img src="assets/images/almaspalogga.png" height="350" width="350" alt="Alma Spa logga">
-      <h2><i>Lämna vardagen hemma för en stund, hitta lugnet hos oss.</i></h2>
-    </header>
-    <section>
-      <h1>Här kan du boka ditt besök</h1>
-      <label for="besok">Välj datum och tid för ditt besök:</label>
-      <input type="datetime-local" id="besok" name="besok">
-      <div>
-      <p>Prislista</p>
-      <ul>
-        <li><b>Yoga:</b> 30 minuter/1 timme: 300 kr/550 kr</li>
-        <li><b>Soundhealing:</b> 30 minuter/1 timme: 200 kr/450 kr</li>
-        <li><b>Breathwork:</b> 30 minuter/1 timme: 250 kr/500 kr</li>
-        <li><b>Mindfulness:</b> 30 minuter/1 timme: 100 kr/200 kr</li>
-        <li><b>Meditation:</b> 30 minuter/1 timme: 150 kr/300 kr</li>
-      </ul>
-      </div>
-      <div>
-      <p>Massage:</p>
-      <ul>
-        <li><b>Klassisk massage:</b> 30 minuter/1 timme: 500 kr/800 kr</li>
-        <li><b>Hot stone massage:</b> 30 minuter/1 timme: 250 kr/500 kr</li>
-        <li><b>Lymfmassage:</b> 30 minuter/1 timme: 700 kr/1100 kr</li>
-        <li><b>Huvudmassage:</b> 30 minuter/1 timme: 200 kr/450 kr</li>
-      </ul>
-</div>
-      <section>
-        <b>Behandlingar och klasser:</b>
-        <hr>
-        <p>
-          <b>Yoga:</b> Våra erfarna yogainstruktörer leder yogaklasser där vi
-          genom rörelse, andning och närvaro skapar en balans mellan kropp och
-          sinne.
-        </p>
-        <p>
-          <b>Soundhealing:</b> Vi erbjuder behandlingsformen soundhealing som
-          med hjälp av ljudvågor, vibrationer samt instrument som gongar,
-          klangskålar och rösten som verkar avslappnande och minskar stress.
-        </p>
-        <p>
-          <b>Breathwork:</b> Vi lär ut ett flertal andningstekniker för att
-          hjälpa kroppens nervsystem hitta ett lugn.
-        </p>
-        <p>
-          <b>Mindfulness:</b> Här jobbar vi med att vara närvarande, att möta
-          tankar och känslor utan att döma, för att skapa inre lugn och en fin
-          stund för en själv.
-        </p>
+<head>
+  <meta charset="utf-8">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&family=Google+Sans:ital,opsz,wght@0,17..18,400..700;1,17..18,400..700&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/style.css">
+  <title>Boka ditt besök</title>
+</head>
 
-        <p>
-          <b>Meditation:</b> Meditation är en stund för stillhet och närvaro.
-          Våra instruktörer guidar dig att rikta fokus inåt med hjälp av t.ex
-          andning, medvetenhet och visualisering, för att släppa vardagens
-          tankar och finna inre lugn.
-        </p>
-        <p>
-          <b>Massage:</b> Här finns allt från klassisk massage till hot stone
-          massage och lymfmassage.
-        </p>
+<body>
+  <header>
+    <div>
+      <section class="hero">
+        <img class="logo" src="assets/images/almaspalogga.png" height="350" width="350" alt="Alma Spa logga">
+        <h2 class="motto"><i>Lämna vardagen hemma för en stund, hitta lugnet hos oss.</i></h2>
       </section>
+    </div>
+  </header>
+  <main>
+    <nav class="navigation">
+      <ul>
+        <li><a href="startsida.html">Tillbaka till startsidan</a></li>
+        <li><a href="klasserochbehandlingar.html">Klasser och Behandlingar</a></li>
+        <li><a href="om-oss.html">Om oss</a></li>
+        <li><a href="tilltugg.html">Barmeny</a></li>
+      </ul>
+    </nav>
+    <section>
+      <h1 class="title-text">Här kan du boka ditt besök</h1>
+      <div class="bokning-layout">
+        <div class="bokning-info">
+          <label for="besok"><b>Planera ditt besök</b></label>
+          <input type="datetime-local" id="besok" name="besok">
+          <button type="submit">Boka</button>
+        </div>
+        <div class="prislista-layout">
+          <div class="prislista">
+            <p class="prislista-rubrik">Prislista</p>
+            <ul>
+              <li><b>Yoga:</b> 30min 300kr / 1h 550 kr</li>
+              <li><b>Soundhealing:</b> 30min 200kr / 1h 450 kr</li>
+              <li><b>Breathwork:</b> 30min 250kr / 1h 500 kr</li>
+              <li><b>Mindfulness:</b> 30min 100kr / 1h 200 kr</li>
+              <li><b>Meditation:</b> 30min 150kr / 1h 300 kr</li>
+            </ul>
+          </div>
+          <div class="prislista-massage">
+            <p class="massage-rubrik">Massage:</p>
+            <ul>
+              <li><b>Klassisk massage:</b> 30min 500kr / 1h 800 kr</li>
+              <li><b>Hot stone massage:</b> 30min 250kr / 1h 500 kr</li>
+              <li><b>Lymfmassage:</b> 30min 700kr / 1h 1100 kr</li>
+              <li><b>Huvudmassage:</b> 30min 200kr / 1h 450 kr</li>
+            </ul>
+          </div>
+        </div>
+      </div>
     </section>
-  </body>
+  </main>
+</body>
+
 </html>
