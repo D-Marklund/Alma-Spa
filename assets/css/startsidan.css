@@ -10,9 +10,9 @@ html {
     overflow-y: auto; /* Tillåter scrollning upp och ner */
 }
 .logo {
-    width: 180px;
+    width: 450px;
     max-width: 100%;
-    height: auto;
+    height: 450px;
 }
 .motto {
     text-align: left;
