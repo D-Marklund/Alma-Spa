@@ -369,7 +369,7 @@ header {
     font-weight: bold;
     padding: 10px;
     font-size: 20px;
-    text-shadow: 0.1px 0.1px 0.1px rgb(255, 255, 255);
+    text-shadow: 0.1px 0.1px 0.1px rgb(7, 6, 6);
 }
 
 /*.navigation a:visited {
@@ -381,7 +381,7 @@ header {
     border-radius: 5px;
     background-color: #49372D;
     background-image: linear-gradient(to left, #79583F, #B58A59);
-    text-shadow: 0.1px 0.1px 0.1px rgb(255, 255, 255);
+    text-shadow: 0.1px 0.1px 0.1px rgb(7, 6, 6);
 }
 
 .navigation a:active {
