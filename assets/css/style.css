@@ -39,7 +39,7 @@ h6 {
 }
 
 /*===============================
-Om oss - Sidan  
+GEMENSAM Om oss och Behandlingar CSS
 =================================*/
 .about,
 .treatment-list,
@@ -60,6 +60,10 @@ Om oss - Sidan
     font-size: 24px;
     line-height: 1.5;
     color: #49372D;
+}
+.about-row:not(:first-of-type) p {
+    border-top: 2px solid #B58A59;
+    padding-top: 15px;
 }
 
 .about-row,
@@ -126,17 +130,54 @@ Om oss - Sidan
             100% 100%,
             0 100%);
 }
+/*===============================
+Om oss - Sidan
+=================================*/
+/* OM OSS */
+/* huvudrubrik */
+.about h1 {
+    text-align: center;
+    border-bottom: 2px solid #B58A59;
+    margin: 0 0 60px;
+    padding-bottom: 10px;
+}
 
+/* placering av bilder och text */
+.about-row {
+    align-items: flex-start;
+    margin-bottom: 60px;
+}
+
+
+/* dekorativa linjer ovanför textstyckena */
+.about-row:not(:first-of-type) p {
+    border-top: 2px solid #B58A59;
+    padding-top: 15px;
+}
+
+/* avslutande sektion */
+.about-ending {
+    text-align: center;
+    border-top: 2px solid #B58A59;
+    margin: 40px 20px 0;
+    padding-top: 20px;
+}
+
+/* avslutande text */
+.about-ending p {
+    max-width: 700px;
+    margin: 0 auto;
+}
+
+/* vågens höjd och mellanrum */
+.about::after {
+    height: 150px;
+    margin-top: 40px;
+}
 /*===============================
 Klasser och behandling-sidan
 =================================*/
 /* BEHANDLINGAR */
-.treatments {
-    max-width: 1600px;
-    margin: 0 auto;
-    padding: 30px 30px 0;
-}
-
 .treatments h1 {
     display: flex;
     align-items: center;
@@ -166,12 +207,6 @@ Klasser och behandling-sidan
     border-radius: 8px;
     box-sizing: border-box;
 }
-.treatment a:hover {
-    background-color: #49372D;
-    background-image: linear-gradient(to left, #79583F, #B58A59);
-    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
-    transition: 0.3s ease;
-}
 
 .treatment-content img {
     box-sizing: border-box;
@@ -193,9 +228,7 @@ Klasser och behandling-sidan
 
 /* placering av bilder och text */
 .treatment-content {
-    display: flex;
     align-items: flex-start;
-    gap: 40px;
 }
 
 
@@ -224,13 +257,21 @@ Klasser och behandling-sidan
     padding-bottom: 60px;
     margin-bottom: 60px;
 }
+.treatment a:hover {
+    background-color: #49372D;
+    background-image: linear-gradient(to left, #79583F, #B58A59);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
+
+
+.treatment:last-child {
+    margin-bottom: 0;
+}
 
 /* dekorativa avdelningslinjer */
 .treatment:not(:last-child) {
     border-bottom: 2px solid #B58A59;
-}
-.treatment:last-child {
-    margin-bottom: 0;
 }
 
 /* sandfärgad bakgrund */
