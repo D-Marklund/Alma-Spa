@@ -166,6 +166,12 @@ Klasser och behandling-sidan
     border-radius: 8px;
     box-sizing: border-box;
 }
+.treatment a:hover {
+    background-color: #49372D;
+    background-image: linear-gradient(to left, #79583F, #B58A59);
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+    transition: 0.3s ease;
+}
 
 .treatment-content img {
     box-sizing: border-box;
@@ -244,7 +250,7 @@ Klasser och behandling-sidan
 Boka Besök-sidan
 =================================*/
 /*==Header==*/
-header {
+.header {
     background-color: #D8C3A5;
     text-align: center;
     padding: 20px;
