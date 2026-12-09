@@ -1,0 +1,284 @@
+* {
+    box-sizing: border-box;
+}
+
+html {
+    min-height: 100%;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+body {
+    background-color: #F2EBDD;
+    color: #49372D;
+    font-family: "Cormorant Garamond", serif;
+    margin: 0;
+    width: 100%;
+    min-height: 100vh;
+    overflow-x: hidden;
+    overflow-y: auto;
+}
+
+/* HEADER */
+
+header {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: #78816A;
+    padding: 20px 35px;
+    min-height: 250px;
+}
+
+header a {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 200px;
+    height: 200px;
+    background: transparent;
+}
+
+header a img {
+    display: block;
+    width: 350px;
+    height: 350px;
+    object-fit: contain;
+    background: transparent;
+}
+
+.sidrubrik {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    color: #49372D;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    padding: 20px 45px;
+}
+
+.sidrubrik::before,
+.sidrubrik::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #B58A59;
+}
+
+header h2 {
+    flex: 1;
+    font-size: 35px;
+    font-weight: 400;
+    color: #F2EBDD;
+    padding-left: 25px;
+}
+
+header h2 i {
+    font-style: normal;
+}
+
+header h1 {
+    order: 3;
+    display: block;
+    width: calc(100% + 70px);
+    margin: 15px -35px -15px;
+    background-color: #F2EBDD;
+    color: #49372D;
+    text-align: center;
+    font-size: 30px;
+    font-weight: 600;
+    padding: 18px 10px;
+    border-bottom: 2px solid #B58A59;
+}
+
+/* MENY */
+
+.meny {
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    width: 100%;
+    padding: 30px 45px;
+    background-color: #D8C3A5;
+}
+
+.meny nav {
+    width: 35%;
+}
+
+.meny ul {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    list-style: none;
+}
+
+.meny li a {
+    display: block;
+    text-align: center;
+    background-color: #354B39;
+    color: #F2EBDD;
+    padding: 13px 10px;
+    font-size: 17px;
+    border-radius: 3px;
+    transition: background-color 0.3s;
+}
+
+.meny li a:hover {
+    background-color: #78816A;
+}
+
+.meny img {
+    display: block;
+    width: 40%;
+    height: auto;
+    object-fit: contain;
+    border: 4px solid white;
+    background: transparent;
+    border-radius: 12px;
+}
+
+/* MAIN */
+
+main {
+    width: 100%;
+}
+
+.vilkaärvi {
+    text-align: center;
+    padding: 55px 60px 65px;
+}
+
+.vilkaärvi h2 {
+    font-size: 30px;
+    font-weight: 600;
+    margin-bottom: 25px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+}
+
+.vilkaärvi h2::before,
+.vilkaärvi h2::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #B58A59;
+}
+
+.vilkaärvi p {
+    font-size: 21px;
+    line-height: 1.5;
+    margin-bottom: 5px;
+}
+
+/* ÖPPETTIDER */
+
+.öppettider {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+    padding: 25px 45px;
+    font-size: 19px;
+}
+
+.öppettider img {
+    width: 35px;
+    height: 35px;
+}
+
+/* FOOTER */
+
+footer {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    gap: 30px;
+    width: 100%;
+    min-height: 300px;
+    padding: 65px 45px 55px;
+    margin: 0;
+    background-color: #78816A;
+    color: #F2EBDD;
+}
+
+/* GRÖNA VÅGEN */
+
+footer::before {
+    content: "";
+    position: absolute;
+    display: block;
+    height: 80px;
+    width: 100%;
+    left: 0;
+    top: -40px;
+    background-color: #78816A;
+    z-index: 0;
+
+    clip-path: polygon(
+        0 10%,
+        10% 14%,
+        20% 16%,
+        30% 15%,
+        40% 11%,
+        50% 7%,
+        60% 4%,
+        70% 3%,
+        80% 4%,
+        90% 7%,
+        100% 11%,
+        100% 100%,
+        0 100%
+    );
+}
+
+/* KONTAKTUPPGIFTER */
+
+.hittakontakt {
+    position: relative;
+    z-index: 1;
+    display: grid;
+    grid-template-columns: 25px auto;
+    align-items: center;
+    gap: 12px;
+    font-size: 19px;
+}
+
+.hittakontakt h2 {
+    grid-column: 1 / 3;
+    font-size: 27px;
+    font-weight: 600;
+    margin-bottom: 10px;
+}
+
+.hittakontakt img {
+    width: 22px;
+    height: 22px;
+    border: none;
+    outline: none;
+    box-shadow: none;
+}
+
+.hittakontakt b {
+    font-weight: 400;
+}
+
+/* FOOTERBILD */
+
+footer > img {
+    position: relative;
+    z-index: 1;
+    display: block;
+    width: 40%;
+    height: auto;
+    object-fit: contain;
+    border: 4px solid white;
+    border-radius: 12px;
+}
