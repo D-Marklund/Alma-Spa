@@ -216,7 +216,7 @@ Klasser och behandling-sidan
 /* mellanrum mellan behandlingarna */
 .treatment {
     padding-bottom: 60px;
-    margin-bottom: 60px;
+    margin-bottom: 0;
 }
 
 /* dekorativa avdelningslinjer */
