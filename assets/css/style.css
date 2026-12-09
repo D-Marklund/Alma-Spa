@@ -377,10 +377,9 @@ header {
     text-shadow: 1px 1px 1px rgb(7, 6, 6);
 }
 
-/*.navigation a:visited {
-    color: #9d08d8;
-    text-decoration: dotted;
-    }*/
+.navigation a:visited {
+    color: #e21c785d;
+    }
 .navigation a:hover {
     color: #F2EBDD;
     border-radius: 5px;
@@ -390,7 +389,7 @@ header {
 }
 
 .navigation a:active {
-    color: #c2165e;
+    color: #B58A59;
     border-radius: 5px;
 }
 
