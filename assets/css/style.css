@@ -364,7 +364,7 @@ header {
 }
 
 .navigation a {
-    color: #49372D;
+    color: #F2EBDD;
     text-decoration: none;
     font-weight: bold;
     padding: 10px;
@@ -385,7 +385,7 @@ header {
 }
 
 .navigation a:active {
-    color: #F2EBDD;
+    color: #c2165e;
     border-radius: 5px;
 }
 
