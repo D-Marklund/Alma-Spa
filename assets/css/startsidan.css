@@ -29,6 +29,12 @@ h6 {
     color: #49372D;
     font-family: 'Gabriola', serif;
 }
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0px;
+}
 /* BODY – sidans grundläggande utseende */
 body {
     background-color: #F2EBDD; /* Bakgrundsfärg */
