@@ -369,7 +369,7 @@ header {
     font-weight: bold;
     padding: 10px;
     font-size: 18px;
-    text-shadow: 1px 1px 1px rgb(255, 255, 255);
+    text-shadow: 0.1px 0.1px 0.1px rgb(255, 255, 255);
 }
 
 /*.navigation a:visited {
@@ -377,11 +377,11 @@ header {
     text-decoration: dotted;
     }*/
 .navigation a:hover {
-    color: #D8C3A5;
+    color: #49372D;
     border-radius: 5px;
     background-color: #49372D;
     background-image: linear-gradient(to left, #79583F, #B58A59);
-    text-shadow: 2px 2px 2px rgb(255, 255, 255);
+    text-shadow: 0.1px 0.1px 0.1px rgb(255, 255, 255);
 }
 
 .navigation a:active {
