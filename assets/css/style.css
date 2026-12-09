@@ -351,6 +351,7 @@ header {
     list-style: none;
     justify-content: left;
     width: 100%;
+    font-weight: bold;
 }
 
 .navigation ul {
