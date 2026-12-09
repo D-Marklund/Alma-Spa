@@ -136,6 +136,11 @@ Om oss - Sidan
 Klasser och behandling-sidan
 =================================*/
 /* BEHANDLINGAR */
+.treatments {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 30px 30px 0;
+}
 .treatments h1 {
     display: flex;
     align-items: center;
@@ -186,8 +191,9 @@ Klasser och behandling-sidan
 
 /* placering av bilder och text */
 .treatment-content {
-    align-items: flex-start;
     display: flex;
+    align-items: flex-start;
+    gap: 40px;
 }
 
 
