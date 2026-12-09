@@ -346,7 +346,7 @@ header {
     background-color: #78816A;
     border: 1px solid #49372D;
     display: flex;
-    color: #49372D;
+    color: black;
     padding: 10px;
     list-style: none;
     justify-content: left;
