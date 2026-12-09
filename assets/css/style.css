@@ -486,7 +486,7 @@ header {
 Tilltugg-sidan
 =================================*/
 .barmeny h2 {
-    font-size: 35px;
+    font-size: 30px;
     text-align: center;
     color: #49372D;
     display: flex;
@@ -496,11 +496,18 @@ Tilltugg-sidan
     margin-right: 25px;
 }
 
+.overgripande {
+    max-width: 1600px;
+    box-sizing: border-box;
+    margin: 0 auto;
+    padding: 30px 30px 0;
+}
+
 .barmeny h2::before,
 .barmeny h2::after {
     content: "";
     flex: 1;
-    height: 4px;
+    height: 2px;
     background-color: #B5915D;
 }
 
@@ -521,25 +528,25 @@ a {
 
 .barinfo {
     text-align: center;
-   font-size: 18px;
+   font-size: 20px;
 }
 
 .meny {
     display: flex;
     justify-content: center;
     gap: 300px;
-    font-size: 18px;
+    font-size: 20px;
 }
 
 .meny1 h3 {
     text-align: center;
-    border-bottom: 4px solid #B5915D;
+    border-bottom: 2px solid #B5915D;
     padding-bottom: 5px;
 }
 
 .meny2 h3 {
     text-align: center;
-    border-bottom: 4px solid #B5915D;
+    border-bottom: 2px solid #B5915D;
     padding-bottom: 5px;
 }
 
@@ -556,7 +563,7 @@ a {
 .drinkar h3 {
     text-align: center;
     margin-bottom: 10px;
-    border-bottom: 4px solid #B5915D;
+    border-bottom: 2px solid #B5915D;
     padding-bottom: 5px;
 }
 
