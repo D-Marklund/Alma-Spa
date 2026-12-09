@@ -130,50 +130,7 @@ Om oss - Sidan
             100% 100%,
             0 100%);
 }
-.navigation {
-    background-color: #78816A;
-    border: 1px solid #49372D;
-    display: flex;
-    color: #050505;
-    padding: 10px;
-    list-style: none;
-    justify-content: left;
-    width: 100%;
-}
-.navigation ul {
-    display: flex;
-    justify-content: space-evenly;
-    list-style: none;
-    align-items: center;
-    width: 100%;
-}
 
-.navigation a {
-    color: #F2EBDD;
-    text-decoration: none;
-    font-weight: bold;
-    padding: 10px;
-    font-size: 18px;
-    text-shadow: 1px 1px 1px rgb(5, 5, 5);
-}
-
-.navigation a:hover {
-    color: #D8C3A5;
-    border-radius: 5px;
-    background-color: #49372D;
-    background-image: linear-gradient(to left, #79583F, #B58A59);
-    text-shadow: 2px 2px 2px rgb(253, 253, 253);
-}
-
-.navigation a:active {
-    color: #F2EBDD;
-    border-radius: 5px;
-}
-
-.navigation a:visited {
-    color: #49372D;
-    text-decoration: dotted;
-}
 /*===============================
 Klasser och behandling-sidan
 =================================*/
