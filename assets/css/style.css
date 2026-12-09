@@ -1,3 +1,521 @@
+/*===============================
+Grundläggande CSS
+=================================*/
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+.logo {
+    width: 180px;
+    max-width: 100%;
+    height: auto;
+}
+
+.motto {
+    text-align: left;
+    font-size: 35px;
+    color: #49372D;
+    text-shadow: 1px 1px 1px rgb(255, 252, 252);
+}
+
 body {
     background-color: #F2EBDD;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    color: #49372D;
+    font-family: 'Gabriola', serif;
+}
+
+/*===============================
+Om oss - Sidan  
+=================================*/
+.about {
+    max-width: 1600px;
+    margin: 0 auto;
+    padding: 30px 30px 0;
+    box-sizing: border-box;
+}
+
+/* huvudrubrik */
+.about h1 {
+    text-align: center;
+    font-size: 48px;
+    color: #354B39;
+    border-bottom: 2px solid #B58A59;
+    margin: 0 20px 20px;
+    padding-bottom: 10px;
+}
+
+/* placering av bilder och text */
+.about-row {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 40px;
+}
+
+/* bilder */
+.about-row img {
+    width: 45%;
+    height: auto;
+    border: 4px solid white;
+    border-radius: 8px;
+}
+
+/* text */
+.about-row p {
+    flex: 1;
+    min-width: 0;
+    margin: 0;
+    font-size: 24px;
+    line-height: 1.5;
+    color: #49372D;
+}
+
+/* dekorativa linjer ovanför textstyckena */
+.about-row:not(:first-of-type) p {
+    border-top: 2px solid #B58A59;
+    padding-top: 15px;
+}
+
+/* avslutande sektion */
+.about-ending {
+    text-align: center;
+    border-top: 2px solid #B58A59;
+    margin: 40px 20px 0;
+    padding-top: 20px;
+}
+
+/* avslutande text */
+.about-ending p {
+    font-size: 24px;
+    color: #49372D;
+    max-width: 700px;
+    margin: 0 auto;
+    line-height: 1.5;
+}
+
+/* vågformad dekoration */
+.about::after {
+    content: "";
+    display: block;
+    height: 150px;
+    width: 100vw;
+    margin-left: calc(50% - 50vw);
+    margin-top: 40px;
+    background-color: #D8C3A5;
+    clip-path: polygon(0 10%,
+            10% 14%,
+            20% 16%,
+            30% 15%,
+            40% 11%,
+            50% 7%,
+            60% 4%,
+            70% 3%,
+            80% 4%,
+            90% 7%,
+            100% 11%,
+            100% 100%,
+            0 100%);
+}
+
+/*===============================
+Klasser och behandling-sidan
+=================================*/
+/* BEHANDLINGAR */
+.treatments h1 {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+    margin: 30px auto 60px;
+    padding: 0 30px;
+}
+
+.treatments h1::before,
+.treatments h1::after {
+    content: "";
+    flex: 1;
+    height: 2px;
+    background-color: #B58A59;
+}
+
+/* bokningslänkar */
+.treatment a {
+    display: block;
+    background-color: #354B39;
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    width: 45%;
+    padding: 10px;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-sizing: border-box;
+}
+
+.treatment-content img {
+    box-sizing: border-box;
+}
+
+/* behandlingsnamn */
+.treatment h2 {
+    font-size: 32px;
+    margin: 0;
+    color: white;
+}
+
+/* behandlingspriser */
+.treatment-price {
+    display: block;
+    font-size: 20px;
+}
+
+
+/* placering av bilder och text */
+.treatment-content {
+    align-items: flex-start;
+    display: flex;
+}
+
+
+/* behandlingarnas beskrivningar */
+.treatment p {
+    padding-top: 10px;
+}
+
+
+/* placering av massagealternativen */
+.massage-options {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px 40px;
+    margin-bottom: 20px;
+}
+
+/* massagealternativens bokningslänkar */
+.massage-options a {
+    width: 100%;
+    margin: 0;
+}
+
+/* mellanrum mellan behandlingarna */
+.treatment {
+    padding-bottom: 60px;
+    margin-bottom: 60px;
+}
+
+/* dekorativa avdelningslinjer */
+.treatment:not(:last-child) {
+    border-bottom: 2px solid #B58A59;
+}
+
+/* sandfärgad bakgrund */
+.treatment-sand {
+    background-color: #D8C3A5;
+    box-shadow: 0 0 0 100vmax #D8C3A5;
+    clip-path: inset(0 -100vmax);
+}
+
+/* vågens höjd och anslutning till nästa sektion */
+.treatment-cream::after {
+    height: 100px;
+    margin-bottom: -2px;
+}
+
+/*===============================
+Boka Besök-sidan
+=================================*/
+/*==Header==*/
+header {
+    background-color: #D8C3A5;
+    text-align: center;
+    padding: 20px;
+}
+
+.title-text {
+    text-align: center;
+    margin: 20px 0;
+    font-size: 48px;
+    color: #49372D;
+    text-shadow: 0.9px 0.9px 0.9px rgb(255, 252, 252);
+}
+
+/*==Hero==*/
+.hero {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    padding: 0px;
+}
+
+.divider {
+    border: 2px solid #B58A59;
+    margin: 20px 0;
+}
+
+/*==Main==*/
+.prislista {
+    font-weight: bold;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 20px;
+    color: #3d2b22;
+    font-size: 20px;
+}
+
+.prislista-massage {
+    font-weight: bold;
+    margin-top: 20px;
+    color: #3d2b22;
+    font-size: 20px;
+}
+
+.prislista-rubrik {
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.massage-rubrik {
+    font-weight: bold;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.bokning-layout {
+    display: flex;
+    align-items: flex-start;
+    gap: 40px;
+    padding: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+.bokning-info {
+    flex: 1;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.prislista-layout {
+    flex: 1;
+}
+
+.bokning-info input {
+    background-color: #F2EBDD;
+    color: #49372D;
+    border: 1px solid #B58A59;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.bokning-info button {
+    background-color: #78816A;
+    color: #FFFFFF;
+    border: 1px solid #49372D;
+    border-radius: 5px;
+    padding: 10px 25px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.bokning-info label {
+    font-size: 20px;
+    color: #49372D;
+}
+
+/*==Navigation==*/
+.navigation {
+    background-color: #78816A;
+    border: 1px solid #49372D;
+    display: flex;
+    color: #F2EBDD;
+    padding: 10px;
+    list-style: none;
+    justify-content: left;
+    width: 100%;
+}
+
+.navigation ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+    width: 100%;
+}
+
+.navigation a {
+    color: #F2EBDD;
+    text-decoration: none;
+    font-weight: bold;
+    padding: 10px;
+    font-size: 18px;
+    text-shadow: 1px 1px 1px rgb(5, 5, 5);
+}
+
+.navigation a:hover {
+    color: #D8C3A5;
+    border-radius: 5px;
+    background-color: #49372D;
+    background-image: linear-gradient(to left, #79583F, #B58A59);
+    text-shadow: 1px 1px 1px rgb(5, 5, 5);
+}
+
+.navigation a:active {
+    color: #F2EBDD;
+    border-radius: 5px;
+}
+
+.navigation a:visited {
+    color: #49372D;
+    text-decoration: dotted;
+}
+
+/*==Footer==*/
+.footer p {
+    position: relative;
+    z-index: 1;
+}
+
+.footer {
+    position: relative;
+    background-color: #78816A;
+    margin-top: 80px;
+    padding: 20px;
+    text-align: center;
+    color: #F2EBDD;
+}
+
+.footer::before {
+    /* Vi har valt att ha en våg i nedre delen av sidan men den här har vi fått hjälp med via AI */
+    content: "";
+    position: absolute;
+    display: block;
+    width: 100%;
+    height: 80px;
+    left: 0;
+    top: -40px;
+    background-color: #78816A;
+    z-index: 0;
+
+    clip-path: polygon(0 25%,
+            5% 33%,
+            10% 40%,
+            15% 45%,
+            20% 47%,
+            25% 45%,
+            30% 40%,
+            35% 33%,
+            40% 25%,
+            45% 17%,
+            50% 11%,
+            55% 7%,
+            60% 5%,
+            65% 7%,
+            70% 11%,
+            75% 17%,
+            80% 25%,
+            85% 33%,
+            90% 39%,
+            95% 43%,
+            100% 45%,
+            100% 100%,
+            0 100%);
+}
+
+/*===============================
+Tilltugg-sidan
+=================================*/
+.barmeny h2 {
+    font-size: 30px;
+    text-align: center;
+    color: #49372D;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    margin-left: 25px;
+    margin-right: 25px;
+}
+
+.barmeny h2::before,
+.barmeny h2::after {
+    content: "";
+    flex: 1;
+    height: 4px;
+    background-color: #B5915D;
+}
+
+.navigation ul {
+    display: flex;
+    justify-content: space-evenly;
+    list-style: none;
+    align-items: center;
+    width: 100%;
+}
+
+a {
+    color: #F2EBDD;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.meny {
+    display: flex;
+    justify-content: center;
+    gap: 300px;
+    font-size: 20px;
+}
+
+.meny1 h3,
+.meny2 h3 {
+    text-align: center;
+    border-bottom: 4px solid #B5915D;
+    padding-bottom: 5px;
+}
+
+.meny2 h3 {
+    width: 310px;
+}
+
+.drinkar {
+    width: 500px;
+    margin: 20px auto;
+    font-size: 20px;
+}
+
+.drinkar h3 {
+    text-align: center;
+    margin-bottom: 10px;
+    border-bottom: 4px solid #B5915D;
+    padding-bottom: 5px;
+}
+
+.drinklista {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.bilddrink {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-top: 60px;
+    margin-bottom: 30px
 }
