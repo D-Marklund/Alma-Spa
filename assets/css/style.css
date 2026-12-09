@@ -377,7 +377,7 @@ header {
     text-decoration: dotted;
     }*/
 .navigation a:hover {
-    color: #49372D;
+    color: #F2EBDD;
     border-radius: 5px;
     background-color: #49372D;
     background-image: linear-gradient(to left, #79583F, #B58A59);
