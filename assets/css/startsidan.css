@@ -338,6 +338,7 @@ footer > img {
     border-radius: 12px;
 }
 .copyright {
+    /* Inställningar för copyright-texten som gör att texten placeras utan att påverka bilden */
     position: relative;
     z-index: 1; /* Placerar copyright-texten ovanför den gröna vågen */
     text-align: center;

@@ -177,6 +177,7 @@ OM OSS - Sidan
     height: 150px;
     margin-top: 40px;
 }
+/* Här är footer inställningen för att få <p> taggen att placeras korrekt ovanför vågen */
 .about-footer {
     position: relative;
     z-index: 1;
@@ -299,7 +300,7 @@ Klasser och behandling-sidan
     height: 100px;
     margin-bottom: -2px;
 }
-/* Footer för behandlingssidan */
+/* Footer för behandlingssidan, med inställningar för att <p> taggen ska placeras korrekt ovanför vågen */
 .treatment-footer {
     position: relative;
     z-index: 1;
@@ -624,6 +625,7 @@ a {
     margin-top: 60px;
     margin-bottom: 30px
 }
+/* Footer för tilltugg-sidan med inställningar hur <p> taggen ska placeras på sidan */
 .tilltugg-footer {
     margin-top: 40px;
     padding: 20px;
