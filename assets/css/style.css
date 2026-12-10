@@ -530,6 +530,8 @@ Begränsar även bredden på innehållet och centrerar det på sidan. */
 /*===============================
 Tilltugg-sidan
 =================================*/
+
+/*barmenyns titel*/
 .barmeny h2 {
     font-size: 30px;
     text-align: center;
@@ -541,12 +543,16 @@ Tilltugg-sidan
     margin-right: 25px;
 }
 
+/*övergripande regel för sidan (ej över barmeny titel)*/
+
 .overgripande {
     max-width: 1600px;
     box-sizing: border-box;
     margin: 0 auto;
     padding: 30px 30px 0;
 }
+
+/*linjen på sidorna av barmeny titeln*/
 
 .barmeny h2::before,
 .barmeny h2::after {
@@ -555,6 +561,8 @@ Tilltugg-sidan
     height: 2px;
     background-color: #B5915D;
 }
+
+/**/
 
 .tilltuggmeny nav ul {
     display: flex;
@@ -565,16 +573,22 @@ Tilltugg-sidan
     background-color: #78816A;
 }
 
+/*länkfärg*/
+
 a {
     color: #F2EBDD;
     font-size: 18px;
     text-decoration: none;
 }
 
+/*text som beskriver barens öppettider*/
+
 .barinfo {
     text-align: center;
     font-size: 20px;
 }
+
+/*första delen av menysn (tilltugg och alkoholfria drycker)*/
 
 .meny {
     display: flex;
@@ -583,11 +597,15 @@ a {
     font-size: 20px;
 }
 
+/*tilltugg plus linje*/
+
 .meny1 h3 {
     text-align: center;
     border-bottom: 2px solid #B5915D;
     padding-bottom: 5px;
 }
+
+/*alkoholfria drycker plus linje*/
 
 .meny2 h3 {
     text-align: center;
@@ -599,11 +617,15 @@ a {
     width: 310px;
 }
 
+/*övergripande alkoholhaltiga drycker*/
+
 .drinkar {
     width: 500px;
     margin: 20px auto;
     font-size: 20px;
 }
+
+/*rubrik alkoholhaltiga drinkar*/
 
 .drinkar h3 {
     text-align: center;
@@ -612,11 +634,15 @@ a {
     padding-bottom: 5px;
 }
 
+/*drinkar*/
+
 .drinklista {
     display: flex;
     justify-content: center;
     gap: 30px;
 }
+
+/*AI genererad bild på en drink*/
 
 .bilddrink {
     display: flex;
