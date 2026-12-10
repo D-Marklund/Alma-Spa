@@ -3,6 +3,7 @@
 
 <head>
   <meta charset="utf-8">
+  <!-- Den här är en länk mellan VSCode och Google Fonts  -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   <link
@@ -15,6 +16,7 @@
 <body>
   <header>
     <div>
+      <!-- Jag har skapat en div gruppering av hero-sektionen för att kunna styla den separat -->
       <section class="hero">
         <img class="logo" src="assets/images/almaspalogga.png" height="350" width="350" alt="Alma Spa logga">
         <h2 class="motto"><i>Lämna vardagen hemma för en stund, hitta lugnet hos oss.</i></h2>
@@ -22,7 +24,8 @@
     </div>
   </header>
   <main>
-    <nav class="navigation">
+    <nav class="navigation"><!-- Har även skapat en nav-sektion för att kunna styla den separat, och den här stilen
+      är identisk med alla sidor förutom startsidan -->
       <ul>
         <li><a href="startsida.html">Tillbaka till startsidan</a></li>
         <li><a href="klasserochbehandlingar.html">Klasser och Behandlingar</a></li>
@@ -31,13 +34,15 @@
       </ul>
     </nav>
     <section>
+      <!-- Här har jag skapat ett enkelt formulär för bokning, som jag placerat åt vänster i css -->
       <h1 class="title-text">Här kan du boka ditt besök</h1>
       <div class="bokning-layout">
         <div class="bokning-info">
           <label for="besok"><b>Planera ditt besök</b></label>
-          <input type="datetime-local" id="besok" name="besok">
-          <button type="submit">Boka</button>
+          <input type="datetime-local" id="besok" name="besok"> <!-- Jag har skapat en input för att kunna välja datum och tid för bokningen -->
+          <button type="submit">Boka</button> <!-- Jag har skapat en knapp för att kunna skicka in bokningen, men som inte fungerar än -->
         </div>
+        <!-- Jag har också skapat en prislista som jag i css har placerat åt höger. Har även nestlat div elementen för att kunna placera dem korrekt -->
         <div class="prislista-layout">
           <div class="prislista">
             <p class="prislista-rubrik">Prislista</p>
@@ -62,6 +67,8 @@
       </div>
     </section>
   </main>
+  <!-- Här i våran footer har jag placerat copyright-information
+   även skapat en klass för att placera våran våg där i css -->
   <footer class="footer">
     <p>2026 Alma Spa. Alla rättigheter förbehållna.</p>
   </footer>
