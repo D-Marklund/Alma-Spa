@@ -242,6 +242,7 @@ main {
 footer {
     position: relative; /* Gör det möjligt att placera dekorationer i förhållande till footern */
     display: flex;
+    flex-wrap: wrap;
     align-items: center;
     justify-content: space-around;
     gap: 30px;
@@ -335,4 +336,13 @@ footer > img {
     object-fit: contain;
     border: 4px solid white;
     border-radius: 12px;
+}
+.copyright {
+    position: relative;
+    z-index: 1; /* Placerar copyright-texten ovanför den gröna vågen */
+    text-align: center;
+    font-size: 14px;
+    color: #F2EBDD;
+    font-weight: bold;
+    margin-top: 15px;
 }

@@ -177,6 +177,16 @@ OM OSS - Sidan
     height: 150px;
     margin-top: 40px;
 }
+.about-footer {
+    position: relative;
+    z-index: 1;
+    margin-top: -60px;
+    padding: 10px;
+    text-align: center;
+    color: #49372D;
+    font-weight: bold;
+    background-color: #D8C3A5;
+}
 /*===============================
 Klasser och behandling-sidan
 =================================*/
@@ -289,7 +299,17 @@ Klasser och behandling-sidan
     height: 100px;
     margin-bottom: -2px;
 }
-
+/* Footer för behandlingssidan */
+.treatment-footer {
+    position: relative;
+    z-index: 1;
+    margin-top: -60px;
+    padding: 10px;
+    text-align: center;
+    color: #49372D;
+    font-weight: bold;
+    background-color: #D8C3A5;
+}
 /*===============================
 Boka Besök-sidan
 =================================*/
@@ -603,4 +623,11 @@ a {
     align-items: center;
     margin-top: 60px;
     margin-bottom: 30px
+}
+.tilltugg-footer {
+    margin-top: 40px;
+    padding: 20px;
+    text-align: center;
+    color: #49372D;
+    font-weight: bold;
 }
