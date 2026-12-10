@@ -10,6 +10,7 @@ html {
     overflow-y: auto; /* Tillåter scrollning upp och ner */
 }
 .logo {
+    /* Bestämmer storleken på logotypen */
     width: 180px;
     max-width: 100%;
     height: auto;
@@ -20,6 +21,7 @@ html {
     color: #F2EBDD;
     text-shadow: 1px 1px 1px rgb(8, 8, 8);
 }
+/* Bestämmer typsnittet för alla rubriker */
 h1,
 h2,
 h3,
@@ -30,6 +32,7 @@ h6 {
     font-family: 'Gabriola', serif;
 }
 .hero {
+    /* Justerar placeringen av innehållet i hero-sektionen */
     display: flex;
     align-items: center;
     gap: 20px;

@@ -3,18 +3,21 @@ Grundläggande CSS
 =================================*/
 
 * {
+   /* Återställer standardmarginaler och inkluderar padding och border i elementets angivna storlek */
     margin: 0;
     padding: 0;
     box-sizing: border-box;
 }
 
 .logo {
+    /* Bestämmer logtypens storlek och behåller proportioner */
     width: 180px;
     max-width: 100%;
     height: auto;
 }
 
 .motto {
+    /* Bestämmer utseendet för sloganen som är intill logotypen */
     text-align: left;
     font-size: 35px;
     color: #49372D;
@@ -22,12 +25,13 @@ Grundläggande CSS
 }
 
 body {
+    /* Gemensam bakgrundsfärg och typsnitt och radavstånd */
     background-color: #F2EBDD;
     font-family: 'Cormorant Garamond', serif;
     font-size: 18px;
     line-height: 1.6;
 }
-
+/* Gemensamt typsnitt för alla rubriker */
 h1,
 h2,
 h3,
@@ -99,7 +103,7 @@ GEMENSAM Om oss och Behandlingar CSS
 }
 
 /* vågformad dekoration */
-.about::after,
+.about::after,  /* Vi har valt att ha en våg i nedre delen av sidan men den här har vi fått hjälp med via AI */
 .treatment-cream::after {
     content: "";
     display: block;
@@ -131,9 +135,8 @@ GEMENSAM Om oss och Behandlingar CSS
             0 100%);
 }
 /*===============================
-Om oss - Sidan
+OM OSS - Sidan
 =================================*/
-/* OM OSS */
 /* huvudrubrik */
 .about h1 {
     text-align: center;
@@ -209,7 +212,7 @@ Klasser och behandling-sidan
 }
 
 .treatment-content img {
-    box-sizing: border-box;
+    box-sizing: border-box; /* Använder border-box för att inkludera padding och border i elementets totala storlek */
 }
 
 /* behandlingsnamn */
@@ -264,7 +267,7 @@ Klasser och behandling-sidan
     transition: 0.3s ease;
 }
 
-
+/* tar bort mellanrum under sista behandlingen */
 .treatment:last-child {
     margin-bottom: 0;
 }
@@ -296,7 +299,7 @@ Boka Besök-sidan
     text-align: center;
     padding: 20px;
 }
-
+/*==Rubrik==*/
 .title-text {
     text-align: center;
     margin: 20px 0;
@@ -307,6 +310,7 @@ Boka Besök-sidan
 
 /*==Hero==*/
 .hero {
+    /* Justerar placeringen av innehållet i hero-sektionen, den är identisk på alla sidor inklusive startsidan*/
     display: flex;
     align-items: center;
     gap: 20px;
@@ -347,7 +351,8 @@ Boka Besök-sidan
     font-size: 25px;
     margin-bottom: 10px;
 }
-
+/* Här använder vi flexbox för att placera bokningsinformationen till vänster och prislistan till höger.
+Begränsar även bredden på innehållet och centrerar det på sidan. */
 .bokning-layout {
     display: flex;
     align-items: flex-start;
@@ -356,7 +361,7 @@ Boka Besök-sidan
     max-width: 1200px;
     margin: 0 auto;
 }
-
+/* Här har vi placerat bokningsinformationens innehåll vertikalt med ett mellanrum mellan varje element */
 .bokning-info {
     flex: 1;
     display: flex;
@@ -366,10 +371,12 @@ Boka Besök-sidan
 }
 
 .prislista-layout {
-    flex: 1;
+ /* Här används flex: 1 på båda kolumnerna för att ge dem jämnt utrymme */
+    flex: 1; 
 }
 
 .bokning-info input {
+    /* Här har vi anpassat datum och tidsväljarens utseende efter färgtemat för hela hemsidan */
     background-color: #F2EBDD;
     color: #49372D;
     border: 1px solid #B58A59;
@@ -377,7 +384,7 @@ Boka Besök-sidan
     padding: 10px;
     font-size: 16px;
 }
-
+/* Här är inställningar för bokningsknappen */
 .bokning-info button {
     background-color: #78816A;
     color: #FFFFFF;
@@ -387,7 +394,7 @@ Boka Besök-sidan
     font-size: 16px;
     cursor: pointer;
 }
-
+/* Här är inställningar för bokningsinformationen */
 .bokning-info label {
     font-size: 20px;
     color: #49372D;
@@ -407,6 +414,7 @@ Boka Besök-sidan
 }
 
 .navigation ul {
+    /* Här används flexbox och space-evenly för att fördela länkarna jämnt */
     display: flex;
     justify-content: space-evenly;
     list-style: none;
@@ -425,6 +433,8 @@ Boka Besök-sidan
 }
 
 .navigation a:hover {
+    /* Det här ger en övergångseffekt när man håller muspekaren över en länk.
+    Valde också att lägga till en bakgrundsbild med gradient effekt */
     color: #F2EBDD;
     border-radius: 5px;
     background-color: #49372D;
@@ -433,17 +443,21 @@ Boka Besök-sidan
 }
 
 .navigation a:active {
+    /* Det här ändrar färgen när en länk är aktiv */
     color: #a77c5b;
     border-radius: 5px;
 }
 
 /*==Footer==*/
 .footer p {
+    /* Vi använder position: relative och z-index: 1 för att säkerställa att texten ligger ovanpå andra element */
     position: relative;
     z-index: 1;
 }
 
 .footer {
+    /* Vi använder position: relative för att vår dekorativa våg ska
+    positioneras i förhållande till footer-elementet */
     position: relative;
     background-color: #78816A;
     margin-top: 80px;
@@ -453,7 +467,10 @@ Boka Besök-sidan
 }
 
 .footer::before {
-    /* Vi har valt att ha en våg i nedre delen av sidan men den här har vi fått hjälp med via AI */
+    /* Vi har valt att ha en våg i nedre delen av sidan men den här har vi fått hjälp med via AI.
+    Vi använder psuedo-elementet ::before för att skapa vågen istället för att redigera HTML-koden
+    och med hjälp av clip-path så skapas själva vågen. Och z-index: 0 placerar vågen bakom texten 
+    eftersom den har z-index: 1 */
     content: "";
     position: absolute;
     display: block;
