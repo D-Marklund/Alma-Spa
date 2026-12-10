@@ -562,25 +562,6 @@ Tilltugg-sidan
     background-color: #B5915D;
 }
 
-/**/
-
-.tilltuggmeny nav ul {
-    display: flex;
-    justify-content: center;
-    gap: 10px 30px;
-    padding: 40px;
-    list-style-type: none;
-    background-color: #78816A;
-}
-
-/*länkfärg*/
-
-a {
-    color: #F2EBDD;
-    font-size: 18px;
-    text-decoration: none;
-}
-
 /*text som beskriver barens öppettider*/
 
 .barinfo {
